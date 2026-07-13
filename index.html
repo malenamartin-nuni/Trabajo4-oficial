@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro y Contacto - App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+  <h1>FitLife App</h1>
+  <p>Registrate para comenzar tu experiencia fitness.</p>
+</header>
+
+<main>
+<section>
+  <h2>Formulario de registro</h2>
+
+  <form action="https://formspree.io/f/maqkgrzj" method="POST">
+<section>
+  <h2>Formulario de registro</h2>
+
+  <form action="TU_LINK_DE_FORMSPREE" method="POST">
+
+    <fieldset>
+      <legend>Datos personales</legend>
+
+      <label for="nombre">Nombre completo</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo electrónico</label>
+      <input type="email" id="email" name="email" required>
+
+    </fieldset>
+    <fieldset>
+  <legend>Datos de cuenta</legend>
+
+  <label for="usuario">Nombre de usuario</label>
+  <input 
+    type="text" 
+    id="usuario" 
+    name="usuario" 
+    placeholder="Entre 5 y 12 caracteres" 
+    minlength="5" 
+    maxlength="12" 
+    pattern="[A-Za-z0-9]{5,12}" 
+    title="El usuario debe tener entre 5 y 12 caracteres alfanuméricos, sin espacios ni símbolos." 
+    autocomplete="username" 
+    required
+  >
+
+  <label for="pais">País</label>
+  <select id="pais" name="pais" autocomplete="country-name" required>
+    <option value="">Seleccioná un país</option>
+    <option value="Argentina">Argentina</option>
+    <option value="Uruguay">Uruguay</option>
+    <option value="Chile">Chile</option>
+    <option value="Brasil">Brasil</option>
+  </select>
+
+  <label for="ciudad">Ciudad de residencia</label>
+  <input 
+    list="ciudades" 
+    id="ciudad" 
+    name="ciudad" 
+    placeholder="Escribí o elegí una ciudad" 
+    autocomplete="address-level2" 
+    required
+  >
+
+  <datalist id="ciudades">
+    <option value="Buenos Aires">
+    <option value="Córdoba">
+    <option value="Rosario">
+    <option value="Mendoza">
+    <option value="Montevideo">
+    <option value="Santiago de Chile">
+  </datalist>
+</fieldset>
+<fieldset>
+  <legend>Perfil del usuario</legend>
+
+  <p>Género</p>
+
+  <input type="radio" id="femenino" name="genero" value="femenino" required>
+  <label for="femenino">Femenino</label>
+
+  <input type="radio" id="masculino" name="genero" value="masculino">
+  <label for="masculino">Masculino</label>
+
+  <input type="radio" id="otro" name="genero" value="otro">
+  <label for="otro">Otro</label>
+
+  <input type="radio" id="prefiero-no-decir" name="genero" value="prefiero_no_decir">
+  <label for="prefiero-no-decir">Prefiero no decir</label>
+
+  <p>Intereses</p>
+
+  <input type="checkbox" id="entrenamiento" name="intereses" value="entrenamiento">
+  <label for="entrenamiento">Entrenamiento</label>
+
+  <input type="checkbox" id="nutricion" name="intereses" value="nutricion">
+  <label for="nutricion">Nutrición</label>
+
+  <input type="checkbox" id="bienestar" name="intereses" value="bienestar">
+  <label for="bienestar">Bienestar</label>
+
+  <input type="checkbox" id="retos" name="intereses" value="retos">
+  <label for="retos">Retos fitness</label>
+
+  <label for="bio">Biografía corta</label>
+  <textarea 
+    id="bio" 
+    name="biografia" 
+    rows="5" 
+    maxlength="300" 
+    placeholder="Contanos brevemente sobre vos"
+  ></textarea>
+</fieldset>
+
+<button type="submit">Crear cuenta</button>
+
+  </form>
+
+</section>
+  </form>
+</section>
+<section>
+  <h2>Contacto y soporte técnico</h2>
+
+  <form action="TU_LINK_DE_FORMSPREE" method="POST">
+
+    <label for="contacto-nombre">Nombre</label>
+    <input 
+      type="text" 
+      id="contacto-nombre" 
+      name="contacto_nombre" 
+      placeholder="Tu nombre" 
+      autocomplete="name" 
+      required
+    >
+
+    <label for="contacto-email">Email</label>
+    <input 
+      type="email" 
+      id="contacto-email" 
+      name="contacto_email" 
+      placeholder="tu@email.com" 
+      autocomplete="email" 
+      required
+    >
+
+    <label for="motivo">Motivo de contacto</label>
+    <select id="motivo" name="motivo" required>
+      <option value="">Seleccioná una opción</option>
+      <option value="problema_tecnico">Problema técnico</option>
+      <option value="consulta_cuenta">Consulta sobre mi cuenta</option>
+      <option value="pagos">Pagos</option>
+      <option value="otro">Otro</option>
+    </select>
+
+    <label for="mensaje">Mensaje detallado</label>
+    <textarea 
+      id="mensaje" 
+      name="mensaje" 
+      rows="6" 
+      placeholder="Escribí tu mensaje"
+      minlength="10"
+      required
+    ></textarea>
+
+    <input 
+      type="checkbox" 
+      id="terminos" 
+      name="acepta_terminos" 
+      required
+    >
+    <label for="terminos">Acepto los términos y condiciones</label>
+
+    <button type="submit">Enviar mensaje</button>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 FitLife App</p>
+</footer>
+
+</body>
+</html>
